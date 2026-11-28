@@ -29,7 +29,10 @@
     <h2 class="h5 mt-4">{% trans "٦. التعديلات" %}</h2>
     <p>{% trans "قد نُحدّث هذه الشروط من وقت لآخر، وسيظل استمرارك في استخدام المنصة بعد التحديث بمثابة موافقة على الشروط الجديدة." %}</p>
 
-    <h2 class="h5 mt-4">{% trans "٧. التواصل معنا" %}</h2>
-    <p>{% trans "لأي استفسار بخصوص هذه الشروط، راسلنا على" %} <a href="mailto:support@misfound.com">support@misfound.com</a></p>
+    <h2 class="h5 mt-4">{% trans "٧. الجهة المشغّلة" %}</h2>
+    <p>{% blocktrans with company=COMPANY_DISPLAY_NAME cr=COMPANY_CR_NUMBER address=COMPANY_DISPLAY_ADDRESS %}تملك منصة Misfound وتشغّلها وتطوّرها شركة {{ company }}، سجل تجاري رقم {{ cr }}، ومقرّها: {{ address }}. وتعني كلمة «نحن» في هذه الشروط هذه الشركة.{% endblocktrans %}</p>
+
+    <h2 class="h5 mt-4">{% trans "٨. التواصل معنا" %}</h2>
+    <p>{% trans "لأي استفسار بخصوص هذه الشروط، راسلنا على" %} <a href="mailto:{{ COMPANY_SUPPORT_EMAIL }}">{{ COMPANY_SUPPORT_EMAIL }}</a></p>
 </div>
 {% endblock %}

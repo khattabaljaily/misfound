@@ -1377,6 +1377,9 @@ a.mf-pagination__link:hover {
 .mf-footer__column { display: flex; flex-direction: column; gap: 0.65rem; align-items: flex-start; }
 .mf-footer__column a { font-size: 0.9rem; }
 .mf-footer__label { color: var(--mf-teal); font-size: 0.78rem; font-weight: 700; margin-bottom: 0.35rem; }
+.mf-footer__developer { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; border-top: 1px solid rgba(255, 255, 255, 0.1); padding: 1.1rem 0 1.4rem; }
+.mf-footer__developer-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; color: rgba(255, 255, 255, 0.4); }
+.mf-footer__developer-logo { height: 64px; width: auto; }
 .mf-footer__bottom { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; border-top: 1px solid rgba(255, 255, 255, 0.1); padding: 1.1rem 0; font-size: 0.78rem; }
 
 @media (max-width: 991px) {

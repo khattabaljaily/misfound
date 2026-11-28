@@ -99,6 +99,7 @@ TEMPLATES = [
                 'django.contrib.messages.context_processors.messages',
                 'django.template.context_processors.media',
                 'django.template.context_processors.i18n',
+                'apps.core.context_processors.company',
             ],
         },
     },
@@ -123,6 +124,15 @@ AUTH_PASSWORD_VALIDATORS = [
 
 
 # Internationalization — Arabic is the base language; English is switched per-session
+# Misfound is a product owned, operated and developed by Banan for Information Technology (Qatar).
+COMPANY_NAME = 'Banan for Information Technology'
+COMPANY_NAME_AR = 'بنان لتقنية المعلومات'
+COMPANY_CR_NUMBER = '247136'
+COMPANY_URL = 'https://banantechnology.com'
+COMPANY_SUPPORT_EMAIL = 'support@banantechnology.com'
+COMPANY_ADDRESS_EN = 'Office 17, Floor 1, Building 57, Street 250, Zone 45, Doha, Qatar'
+COMPANY_ADDRESS_AR = 'مكتب رقم 17، الطابق الأول، مبنى رقم 57، شارع رقم 250، منطقة رقم 45، الدوحة، قطر'
+
 LANGUAGE_CODE = 'ar'
 LANGUAGES = [
     ('ar', 'العربية'),

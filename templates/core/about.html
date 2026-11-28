@@ -65,6 +65,15 @@
         </div>
     </div>
 
+    <h2 class="h5 mt-4">{% trans "الجهة المشغّلة" %}</h2>
+    <p>{% blocktrans with company=COMPANY_DISPLAY_NAME %}Misfound منتج تملكه وتشغّله وتطوّره شركة {{ company }}، وهي شركة تقنية مقرّها الدوحة، قطر.{% endblocktrans %}</p>
+    <ul>
+        <li>{% trans "اسم الشركة" %}: {{ COMPANY_DISPLAY_NAME }}</li>
+        <li>{% trans "رقم السجل التجاري" %}: {{ COMPANY_CR_NUMBER }}</li>
+        <li>{% trans "عنوان الشركة" %}: {{ COMPANY_DISPLAY_ADDRESS }}</li>
+        <li>{% trans "البريد الإلكتروني" %}: <a href="mailto:{{ COMPANY_SUPPORT_EMAIL }}">{{ COMPANY_SUPPORT_EMAIL }}</a></li>
+    </ul>
+
     <h2 class="h5 mt-4">{% trans "التزامنا" %}</h2>
     <ul>
         <li>{% trans "لا نشارك رقم هاتفك أو بريدك الإلكتروني مع أي مستخدم آخر." %}</li>

@@ -213,6 +213,13 @@
             </div>
             <div class="mf-footer__bottom">
                 <span>&copy; {% now "Y" %} Misfound</span>
+                <span>{% blocktrans with company=COMPANY_DISPLAY_NAME %}منصة مملوكة ومُشغَّلة من {{ company }}{% endblocktrans %}</span>
+            </div>
+            <div class="mf-footer__developer">
+                <span class="mf-footer__developer-label">{% trans "تطوير" %}</span>
+                <a href="{{ COMPANY_URL }}" target="_blank" rel="noopener noreferrer">
+                    <img src="{% static 'img/banan_it_full_white.png' %}" alt="{{ COMPANY_NAME }}" class="mf-footer__developer-logo" width="160" height="88">
+                </a>
             </div>
         </div>
     </footer>

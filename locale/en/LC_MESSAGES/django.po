@@ -35,9 +35,7 @@ msgstr "Choose %(field)s"
 
 #: apps/accounts/forms.py:38
 msgid "حسابك غير مُفعّل بعد. تحقق من بريدك الإلكتروني لإكمال عملية التفعيل."
-msgstr ""
-"Your account isn't activated yet. Check your email to complete activation."
-"Your account isn't verified yet. Check your email to complete verification."
+msgstr "Your account isn't verified yet. Check your email to complete verification."
 
 #: apps/accounts/forms.py:44 apps/accounts/models.py:41
 msgid "رمز التحقق"
@@ -613,10 +611,7 @@ msgstr "Please choose a reason for the flag."
 
 #: apps/reports/views.py:311
 msgid "تم استلام بلاغك، شكرًا لمساعدتك في الحفاظ على جودة المنصة."
-msgstr ""
-"Your report has been received. Thank you for helping keep the platform "
-"trustworthy.Your flag has been received - thanks for helping keep the "
-"platform trustworthy."
+msgstr "Your flag has been received - thanks for helping keep the platform trustworthy."
 
 #: apps/reports/views.py:311
 msgid "سبق أن أبلغت عن هذا الإعلان."
@@ -632,9 +627,7 @@ msgstr "Bad request"
 
 #: templates/400.html:9
 msgid "تعذّر على الخادم فهم هذا الطلب. تحقق من الرابط وحاول مرة أخرى."
-msgstr ""
-"The server couldn't understand this request. Check the link and try again."
-"The server couldn't understand this request. Check the link and try again."
+msgstr "The server couldn't understand this request. Check the link and try again."
 
 #: templates/400.html:11 templates/403.html:11 templates/404.html:11
 #: templates/500.html:28
@@ -655,10 +648,7 @@ msgstr "Page not found"
 
 #: templates/404.html:9
 msgid "يبدو أن الرابط الذي وصلت إليه غير صحيح أو أن الصفحة أصبحت غير متاحة."
-msgstr ""
-"The link you followed appears to be incorrect, or the page is no longer "
-"available.The link you followed seems to be broken, or the page is no longer "
-"available."
+msgstr "The link you followed seems to be broken, or the page is no longer available."
 
 #: templates/500.html:7 templates/500.html:25
 msgid "حدث خطأ غير متوقع"
@@ -724,10 +714,7 @@ msgstr "This code is valid for 10 minutes only."
 
 #: templates/accounts/otp_email.html:26
 msgid "إذا لم تطلب إنشاء حساب في Misfound، يمكنك تجاهل هذه الرسالة بأمان."
-msgstr ""
-"If you didn't request to create a Misfound account, you can safely ignore "
-"this email.If you didn't request to create a Misfound account, you can "
-"safely ignore this email."
+msgstr "If you didn't request to create a Misfound account, you can safely ignore this email."
 
 #: templates/accounts/otp_email.txt:7
 msgid ""
@@ -821,9 +808,7 @@ msgstr "Or copy this link into your browser:"
 #: templates/accounts/password_reset_email.html:34
 #: templates/accounts/password_reset_email.txt:8
 msgid "إذا لم تطلب إعادة تعيين كلمة المرور، يمكنك تجاهل هذه الرسالة بأمان."
-msgstr ""
-"If you didn't request a password reset, you can safely ignore this email.If "
-"you didn't request a password reset, you can safely ignore this email."
+msgstr "If you didn't request a password reset, you can safely ignore this email."
 
 #: templates/accounts/password_reset_email.txt:3
 msgid "وصلنا طلب لإعادة تعيين كلمة المرور الخاصة بحسابك في Misfound."
@@ -916,10 +901,7 @@ msgstr "Found Item"
 
 #: templates/base.html:200
 msgid "نساعد كل صاحب غرض على الوصول إلى غرضه، بخطوة بسيطة وتواصل آمن."
-msgstr ""
-"We help every item's owner reclaim it, with one simple step and safe "
-"communication.We help every owner reach their item, through one simple step "
-"and a safe conversation."
+msgstr "We help every owner reach their item, through one simple step and a safe conversation."
 
 #: templates/base.html:203
 msgid "استكشف"
@@ -1089,10 +1071,7 @@ msgstr "1. Post your report"
 
 #: templates/core/about.html:44 templates/core/home.html:124
 msgid "بلّغ عن غرض فقدته أو عثرت عليه في دقائق، مع صورة ووصف ومكان."
-msgstr ""
-"Report a lost or found item in minutes, with a photo, description, and "
-"location.Report something you've lost or found in minutes, with a photo, "
-"description, and location."
+msgstr "Report something you've lost or found in minutes, with a photo, description, and location."
 
 #: templates/core/about.html:52 templates/core/home.html:129
 msgid "٢. نبحث عن تطابق"
@@ -1100,10 +1079,7 @@ msgstr "2. We look for a match"
 
 #: templates/core/about.html:53 templates/core/home.html:130
 msgid "نظام ذكي يقارن إعلانك تلقائيًا بالإعلانات المقابلة ويقترح ما قد يطابقه."
-msgstr ""
-"A smart system automatically compares your listing with matching ones and "
-"suggests possible matches.A smart system automatically compares your report "
-"against matching ones and suggests possible matches."
+msgstr "A smart system automatically compares your report against matching ones and suggests possible matches."
 
 #: templates/core/about.html:61 templates/core/home.html:135
 msgid "٣. تواصل بأمان"
@@ -1111,10 +1087,7 @@ msgstr "3. Connect safely"
 
 #: templates/core/about.html:62 templates/core/home.html:136
 msgid "تراسل الطرف الآخر داخل المنصة مباشرة، وتتحقق من الملكية قبل التسليم."
-msgstr ""
-"Message the other party directly within the platform, and verify ownership "
-"before handover.Message the other party directly within the platform, and "
-"verify ownership before handing anything over."
+msgstr "Message the other party directly within the platform, and verify ownership before handing anything over."
 
 #: templates/core/about.html:68
 msgid "التزامنا"
@@ -1495,10 +1468,7 @@ msgstr "Your data privacy is protected"
 
 #: templates/core/home.html:167
 msgid "لا نشارك رقم هاتفك أو بريدك الإلكتروني مع أي مستخدم آخر دون موافقتك."
-msgstr ""
-"We never share your phone number or email with other users without your "
-"consent.We never share your phone number or email with another user without "
-"your consent."
+msgstr "We never share your phone number or email with another user without your consent."
 
 #: templates/core/privacy_policy.html:7 templates/core/terms.html:7
 msgid "آخر تحديث: أغسطس 2026"
@@ -1558,17 +1528,11 @@ msgstr "3. How we use your data"
 
 #: templates/core/privacy_policy.html:22
 msgid "عرض إعلاناتك للمستخدمين الآخرين وتمكينهم من التواصل معك بخصوصها."
-msgstr ""
-"Show your listings to other users and let them contact you about them."
-"Showing your reports to other users and enabling them to contact you about "
-"them."
+msgstr "Showing your reports to other users and enabling them to contact you about them."
 
 #: templates/core/privacy_policy.html:23
 msgid "تشغيل نظام التحقق قبل تسليم الأغراض وحماية حسابك."
-msgstr ""
-"Run the verification system before item handover and protect your account."
-"Running the verification system before items are handed over, and protecting "
-"your account."
+msgstr "Running the verification system before items are handed over, and protecting your account."
 
 #: templates/core/privacy_policy.html:24
 msgid "تحسين المنصة والرد على استفساراتك."
@@ -1616,10 +1580,7 @@ msgstr "You can request deletion of your account and data by contacting us."
 
 #: templates/core/privacy_policy.html:37
 msgid "يمكنك حذف أي إعلان نشرته بنفسك بعد استرجاع الغرض."
-msgstr ""
-"You can delete any listing you've posted yourself after the item has been "
-"recovered.You can delete any report you've posted once the item has been "
-"recovered."
+msgstr "You can delete any report you've posted once the item has been recovered."
 
 #: templates/core/privacy_policy.html:40
 msgid "٧. ملفات تعريف الارتباط"
@@ -1662,10 +1623,7 @@ msgstr "2. User responsibilities"
 
 #: templates/core/terms.html:14
 msgid "تقديم معلومات صحيحة عند نشر إعلان أو التواصل بشأنه."
-msgstr ""
-"Provide accurate information when posting a listing or communicating about "
-"it.Providing accurate information when posting a report or communicating "
-"about it."
+msgstr "Providing accurate information when posting a report or communicating about it."
 
 #: templates/core/terms.html:15
 msgid "عدم نشر إعلانات وهمية أو مضلِّلة."
@@ -1677,9 +1635,7 @@ msgstr "Not posting content related to illegal or prohibited items."
 
 #: templates/core/terms.html:17
 msgid "التعامل باحترام مع باقي المستخدمين وعدم إساءة استخدام نظام الرسائل."
-msgstr ""
-"Treat other users with respect and don't misuse the messaging system."
-"Treating other users respectfully and not misusing the messaging system."
+msgstr "Treating other users respectfully and not misusing the messaging system."
 
 #: templates/core/terms.html:20
 msgid "٣. التحقق والتسليم"
@@ -1933,10 +1889,7 @@ msgstr "Confirm recovery"
 
 #: templates/reports/detail.html:197
 msgid "هل استرجعت هذا الغرض فعلاً؟ سيتم وسم الإعلان كمنتهي."
-msgstr ""
-"Have you actually recovered this item? The listing will be marked as "
-"resolved.Have you actually recovered this item? The report will be marked as "
-"closed."
+msgstr "Have you actually recovered this item? The report will be marked as closed."
 
 #: templates/reports/detail.html:198
 msgid "نعم، تم الاسترجاع"
@@ -2024,9 +1977,7 @@ msgstr "Delete report"
 
 #: templates/reports/mine.html:25
 msgid "هل تريد حذف هذا الإعلان نهائيًا؟ لا يمكن التراجع عن هذا الإجراء."
-msgstr ""
-"Do you want to permanently delete this listing? This action cannot be undone."
-"Do you want to permanently delete this report? This action cannot be undone."
+msgstr "Do you want to permanently delete this report? This action cannot be undone."
 
 #: templates/reports/mine.html:27
 msgid "تعذّر حذف الإعلان، يرجى المحاولة مرة أخرى."
@@ -2055,3 +2006,55 @@ msgstr "Could not delete the report, please try again."
 
 #~ msgid "المصدر"
 #~ msgstr "Source"
+
+#: templates/core
+msgid "٧. الجهة المشغّلة"
+msgstr "7. The operating company"
+
+#: templates/core
+msgid "تملك منصة Misfound وتشغّلها وتطوّرها شركة %(company)s، سجل تجاري رقم %(cr)s، ومقرّها: %(address)s. وتعني كلمة «نحن» في هذه الشروط هذه الشركة."
+msgstr "Misfound is owned, operated and developed by %(company)s, commercial registration no. %(cr)s, located at: %(address)s. In these terms, “we” means this company."
+
+#: templates/core
+msgid "٨. الجهة المسؤولة عن البيانات"
+msgstr "8. Who is responsible for your data"
+
+#: templates/core
+msgid "الجهة المسؤولة عن بياناتك هي %(company)s، سجل تجاري رقم %(cr)s، ومقرّها: %(address)s، وهي الشركة التي تملك منصة Misfound وتشغّلها."
+msgstr "The company responsible for your data is %(company)s, commercial registration no. %(cr)s, located at: %(address)s. It owns and operates Misfound."
+
+#: templates/core
+msgid "٩. التواصل معنا"
+msgstr "9. Contact us"
+
+#: templates/core
+msgid "الجهة المشغّلة"
+msgstr "The operating company"
+
+#: templates/core
+msgid "Misfound منتج تملكه وتشغّله وتطوّره شركة %(company)s، وهي شركة تقنية مقرّها الدوحة، قطر."
+msgstr "Misfound is a product owned, operated and developed by %(company)s, a technology company based in Doha, Qatar."
+
+#: templates/core
+msgid "اسم الشركة"
+msgstr "Company name"
+
+#: templates/core
+msgid "رقم السجل التجاري"
+msgstr "Commercial registration number"
+
+#: templates/core
+msgid "البريد الإلكتروني"
+msgstr "Email"
+
+#: templates/core
+msgid "منصة مملوكة ومُشغَّلة من %(company)s"
+msgstr "A platform owned and operated by %(company)s"
+
+#: templates/core
+msgid "تطوير"
+msgstr "Developed by"
+
+#: templates/core/about.html
+msgid "عنوان الشركة"
+msgstr "Company address"

@@ -40,7 +40,10 @@
     <h2 class="h5 mt-4">{% trans "٧. ملفات تعريف الارتباط" %}</h2>
     <p>{% trans "نستخدم ملفات تعريف ارتباط أساسية فقط للحفاظ على تسجيل دخولك وتفضيلاتك، ولا نستخدمها لأغراض إعلانية." %}</p>
 
-    <h2 class="h5 mt-4">{% trans "٨. التواصل معنا" %}</h2>
-    <p>{% trans "لأي استفسار بخصوص خصوصيتك، راسلنا على" %} <a href="mailto:support@misfound.com">support@misfound.com</a></p>
+    <h2 class="h5 mt-4">{% trans "٨. الجهة المسؤولة عن البيانات" %}</h2>
+    <p>{% blocktrans with company=COMPANY_DISPLAY_NAME cr=COMPANY_CR_NUMBER address=COMPANY_DISPLAY_ADDRESS %}الجهة المسؤولة عن بياناتك هي {{ company }}، سجل تجاري رقم {{ cr }}، ومقرّها: {{ address }}، وهي الشركة التي تملك منصة Misfound وتشغّلها.{% endblocktrans %}</p>
+
+    <h2 class="h5 mt-4">{% trans "٩. التواصل معنا" %}</h2>
+    <p>{% trans "لأي استفسار بخصوص خصوصيتك، راسلنا على" %} <a href="mailto:{{ COMPANY_SUPPORT_EMAIL }}">{{ COMPANY_SUPPORT_EMAIL }}</a></p>
 </div>
 {% endblock %}
